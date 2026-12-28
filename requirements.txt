@@ -1,0 +1,13 @@
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn
+nltk
+torch
+transformers
+accelerate
+bitsandbytes
+seqeval
+sklearn-crfsuite
+openpyxl

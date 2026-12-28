@@ -1,0 +1,75 @@
+{
+ "env": {
+  "python": "3.13.18",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "cpu_count": 2,
+  "gpu": "Tesla T4",
+  "sklearn": "1.6.1"
+ },
+ "results": [
+  {
+   "model": "Majority class",
+   "test_accuracy": 0.012987012987012988,
+   "test_macro_f1": 0.000333000333000333,
+   "test_weighted_f1": 0.00033300033300033295,
+   "security_macro_f1": 0.0,
+   "other_macro_f1": 0.0003885003885003885,
+   "train_seconds": 0.0011990070343017578,
+   "predict_seconds": 0.0003590583801269531
+  },
+  {
+   "model": "TF-IDF + Logistic Regression",
+   "test_accuracy": 0.8883116883116883,
+   "test_macro_f1": 0.888210131500773,
+   "test_weighted_f1": 0.8882101315007728,
+   "security_macro_f1": 0.869803658125905,
+   "other_macro_f1": 0.8912778770632508,
+   "train_seconds": 4.414658069610596,
+   "predict_seconds": 0.10521388053894043,
+   "val_macro_f1": 0.8858853536884287,
+   "best_params": "ngram=(1, 1), C=10"
+  },
+  {
+   "model": "TF-IDF + Linear SVM",
+   "test_accuracy": 0.8850649350649351,
+   "test_macro_f1": 0.8851549868059969,
+   "test_weighted_f1": 0.8851549868059971,
+   "security_macro_f1": 0.8873742694361879,
+   "other_macro_f1": 0.8847851063676319,
+   "train_seconds": 0.8398492336273193,
+   "predict_seconds": 0.05603742599487305,
+   "val_macro_f1": 0.8865279331803865,
+   "best_params": "ngram=(1, 2), C=1"
+  },
+  {
+   "model": "TF-IDF (word+char) + Linear SVM",
+   "test_accuracy": 0.9058441558441559,
+   "test_macro_f1": 0.9058477052610475,
+   "test_weighted_f1": 0.9058477052610476,
+   "security_macro_f1": 0.8889174430369944,
+   "other_macro_f1": 0.9086694156317231,
+   "train_seconds": 3.5213801860809326,
+   "predict_seconds": 0.3226644992828369,
+   "val_macro_f1": 0.9069,
+   "best_params": "word(1,2)+char_wb(2,5), C=0.3"
+  },
+  {
+   "model": "TF-IDF (word+char) + Linear SVM, refit on full 10,003 training queries",
+   "test_accuracy": 0.9107142857142857,
+   "test_macro_f1": 0.9107346082731236,
+   "test_weighted_f1": 0.9107346082731236,
+   "security_macro_f1": 0.8864043142263545,
+   "other_macro_f1": 0.9147896572809184,
+   "train_seconds": 5.904481887817383,
+   "predict_seconds": 0.31978344917297363,
+   "val_macro_f1": 0.9069,
+   "best_params": "word(1,2)+char_wb(2,5), C=0.3"
+  }
+ ],
+ "chosen_preprocessing": "P3 + expand contractions",
+ "split": {
+  "train": 8002,
+  "validation": 2001,
+  "test": 3080
+ }
+}

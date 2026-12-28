@@ -1,0 +1,9 @@
+model,test_accuracy,test_macro_f1,security_macro_f1,other_macro_f1,train_seconds,predict_seconds
+Majority class,0.013,0.0003,0.0,0.0004,0.0012,0.0004
+TF-IDF + Logistic Regression,0.8883,0.8882,0.8698,0.8913,4.4147,0.1052
+TF-IDF + Linear SVM,0.8851,0.8852,0.8874,0.8848,0.8398,0.056
+TF-IDF (word+char) + Linear SVM,0.9058,0.9058,0.8889,0.9087,3.5214,0.3227
+"TF-IDF (word+char) + Linear SVM, refit on full 10,003 training queries",0.9107,0.9107,0.8864,0.9148,5.9045,0.3198
+Fine-tuned RoBERTa-base,0.9305,0.9304,0.928,0.9308,224.1128,1.7227
+"Prompted LLM zero-shot (Qwen2.5-7B-Instruct, 4-bit)",0.6091,0.5838,0.4956,0.5985,0.0,1335.566
+"Prompted LLM few-shot, 1 example per intent (Qwen2.5-7B-Instruct, 4-bit)",0.7023,0.6924,0.6071,0.7066,0.0,7672.3

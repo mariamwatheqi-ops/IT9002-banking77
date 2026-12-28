@@ -1,0 +1,25 @@
+{
+ "env": {
+  "python": "3.13.16",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "cpu_count": 2,
+  "gpu": "Tesla T4",
+  "sklearn": "1.6.1"
+ },
+ "results": [
+  {
+   "model": "Fine-tuned RoBERTa-base",
+   "test_accuracy": 0.9305194805194805,
+   "test_macro_f1": 0.9304146085652754,
+   "test_weighted_f1": 0.9304146085652751,
+   "security_macro_f1": 0.9280184278146814,
+   "other_macro_f1": 0.9308139720237074,
+   "train_seconds": 224.1127576828003,
+   "predict_seconds": 1.7227232456207275,
+   "val_macro_f1": 0.922702693740328,
+   "best_params": "lr=3e-5, bs=32, <=6 epochs, maxlen=64",
+   "peak_gpu_gb": 2.574675968,
+   "gpu": "Tesla T4"
+  }
+ ]
+}

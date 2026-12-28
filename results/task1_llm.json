@@ -1,0 +1,50 @@
+{
+ "env": {
+  "python": "3.13.16",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "cpu_count": 2,
+  "gpu": "Tesla T4"
+ },
+ "results": [
+  {
+   "model": "Prompted LLM zero-shot (Qwen2.5-7B-Instruct, 4-bit)",
+   "test_accuracy": 0.6090909090909091,
+   "test_macro_f1": 0.5838038958600159,
+   "test_weighted_f1": 0.5838038958600158,
+   "security_macro_f1": 0.49555989895825636,
+   "other_macro_f1": 0.5985112286769758,
+   "train_seconds": 0.0,
+   "predict_seconds": 1335.566,
+   "val_macro_f1": 0.5637123754599932,
+   "best_params": "k=0 examples per intent, greedy, max_new_tokens=20",
+   "invalid_reply_rate": 0.00909090909090909,
+   "fuzzy_match_rate": 0.03214285714285714,
+   "gpu_seconds_per_1000": 433.6253,
+   "shots_per_intent": 0,
+   "peak_gpu_gb": 5.972775936,
+   "gpu": "Tesla T4",
+   "model_id": "Qwen/Qwen2.5-7B-Instruct",
+   "timing_note": "measured in the first full uninterrupted zero-shot run on a Tesla T4 (printed in the notebook)"
+  },
+  {
+   "model": "Prompted LLM few-shot, 1 example per intent (Qwen2.5-7B-Instruct, 4-bit)",
+   "test_accuracy": 0.7022727272727273,
+   "test_macro_f1": 0.6923838070925089,
+   "test_weighted_f1": 0.692383807092509,
+   "security_macro_f1": 0.6070572901774758,
+   "other_macro_f1": 0.7066048932450144,
+   "train_seconds": 0.0,
+   "predict_seconds": 7672.3,
+   "val_macro_f1": 0.6785788885322478,
+   "best_params": "k=1 examples per intent, greedy, max_new_tokens=20",
+   "invalid_reply_rate": 0.015584415584415584,
+   "fuzzy_match_rate": 0.021103896103896104,
+   "gpu_seconds_per_1000": 2491.0,
+   "shots_per_intent": 1,
+   "peak_gpu_gb": 5.972775936,
+   "gpu": "Tesla T4",
+   "model_id": "Qwen/Qwen2.5-7B-Instruct",
+   "timing_note": "ESTIMATE: 120 test queries timed on a Tesla T4 (2.49 s per query) and scaled to 3,080 queries. The same method gave 461 s per 1,000 queries for zero-shot against 434 s measured on the full run (about 6 % higher)."
+  }
+ ]
+}
